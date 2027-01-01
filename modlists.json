@@ -1,0 +1,37 @@
+[
+  {
+    "title": "ChaosRim",
+    "description": "A stable, good-looking Skyrim with action combat, new lands, quests and followers, built around a fair Adept difficulty. It includes custom starts, an original soundtrack and full distant LOD. Needs Steam Skyrim 1.7.104 with all Anniversary content. Mature themes and some nudity.",
+    "author": "Chaos",
+    "maintainers": [
+      "github/UNSCChaos"
+    ],
+    "game": "skyrimspecialedition",
+    "tags": [
+      "Combat Overhaul",
+      "Total Overhaul",
+      "High Fantasy",
+      "Steam",
+      "DLC Required"
+    ],
+    "nsfw": false,
+    "image_contains_title": true,
+    "force_down": false,
+    "links": {
+      "image": "https://raw.githubusercontent.com/UNSCChaos/ChaosRim/main/ChaosRim.webp",
+      "readme": "https://raw.githubusercontent.com/UNSCChaos/ChaosRim/main/README.md",
+      "download": "https://authored-files.wabbajack.org/ChaosRim.wabbajack_d58155df-4ab3-47b5-b8c2-035e270512e5",
+      "machineURL": "ChaosRim",
+      "discordURL": "https://discord.gg/Uhv9BgSFqa"
+    },
+    "download_metadata": {
+      "Hash": "2iogaFoxeog=",
+      "Size": 8355021557,
+      "NumberOfArchives": 709,
+      "SizeOfArchives": 83367852711,
+      "NumberOfInstalledFiles": 138193,
+      "SizeOfInstalledFiles": 133603994699
+    },
+    "version": "1.0.1"
+  }
+]

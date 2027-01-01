@@ -57,19 +57,24 @@ Two starts were made for ChaosRim. **High Roller** begins at a table with a hood
 | F10 | Body presets |
 | X | Dodge. Double-tapping W, A, S or D also dodges that way. |
 | G (hold) | Pick up everything nearby |
+| C | Inspect the selected item up close, in your inventory |
 | End | Graphics settings (Community Shaders) |
 
 ## Good to know
 
-- **Save by hand.** Autosaves are off when you travel, wait or rest.
+- **Save by hand.** Autosaves are off when you travel, wait or rest. Press F5 to quicksave as soon as your character is made, so you have a save to return to if you die.
 - **Don't use the Sets of Skills page** in the mod settings. Use F8 instead. The page can break your skills.
 - **Don't update, add or remove mods.** The list was tested as it is, and changes can break your save.
 - **Mod settings are already tuned.** You can change them, but you don't have to.
 - **Ready-made faces are in RaceMenu's presets**, sorted by sex and race. Many sit in a folder named after the character, so open the folder and load the file inside.
+- **Pick your race and sex first, then load a face preset.** Presets add extra face shapes that stay when you change the sex afterwards. If a face looks broken, try loading another preset made for that sex.
+- **Body paints or tattoos missing from the character menu?** Finish the menu and save. Then open the console (the ~ key), type `showracemenu` and press Enter. They should be listed the second time.
 
 ## Known issues
 
 - Switching away with Alt+Tab at the main menu or for a long time can freeze the game. End it in Task Manager and start again.
+- Sometimes the game goes to the main menu after you die, instead of loading your last save. Your saves are fine. Just load the newest one.
+- On some PCs the health, magicka and stamina bars run off the screen. Open the Mod Configuration menu, go to TrueHUD and then Player Widget, and set Health X to 0.39, Magicka X to 0.03, Stamina X to 0.78 and each Y to 0.94. Adjust from there until they fit.
 - Health bars can disappear in rare cases. There is no known fix yet, so please report what happened just before.
 - Helmets clip through the head for a moment while you take them off.
 - Weapons can poke through capes.
@@ -84,7 +89,7 @@ Post in the [ChaosRim Discord](https://discord.gg/Uhv9BgSFqa). Say what you were
 
 ChaosRim exists because of the authors of every mod in it. Wabbajack downloads their work from their own pages, so please endorse the mods you enjoy.
 
-- Original songs by Chaos, made with Suno AI
+- Original music by Chaos, made with Suno AI
 - Some RaceMenu faces were adjusted to fit this list. Those included directly, with thanks to their authors:
   - [Mega's HPH Racemenu Presets](https://www.nexusmods.com/skyrimspecialedition/mods/183282)
   - [AW Female Presets for Lost Races of Nirn](https://www.nexusmods.com/skyrimspecialedition/mods/150462)
