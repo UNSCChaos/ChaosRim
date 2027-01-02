@@ -14,7 +14,7 @@
       "Steam",
       "DLC Required"
     ],
-    "nsfw": false,
+    "nsfw": true,
     "image_contains_title": true,
     "force_down": false,
     "links": {

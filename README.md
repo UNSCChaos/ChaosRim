@@ -4,7 +4,7 @@
 
 ChaosRim is a complete Skyrim setup you install with [Wabbajack](https://www.wabbajack.org): action combat, new lands, quests and followers, on a fair Adept difficulty. It has its own starts, its own soundtrack and full distant LOD.
 
-ChaosRim has mature themes and some nudity from its body mods. It has no sex mods.
+**ChaosRim is labeled NSFW.** It has mature themes and nudity from its body mods. It has no sex mods.
 
 **Help, news and bug reports:** [ChaosRim Discord](https://discord.gg/Uhv9BgSFqa)
 
@@ -27,7 +27,7 @@ ChaosRim has mature themes and some nudity from its body mods. It has no sex mod
 ## Install
 
 1. Restart your PC and close your browser. The install uses a lot of memory.
-2. In Wabbajack, go to **Browse lists**, show unofficial lists and pick **ChaosRim**.
+2. In Wabbajack, go to **Browse lists**, turn on both unofficial and NSFW lists, and pick **ChaosRim**.
 3. For the installation location, pick a new, empty folder such as `C:\ChaosRim`. Don't use Program Files, OneDrive, the Desktop or your Skyrim folder.
 4. For the downloads location, pick another folder, such as `C:\ChaosRim Downloads`.
 5. Click **Install** and let it finish. If it stops, start it again with the same folders. It keeps what it already downloaded.
